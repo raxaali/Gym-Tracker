@@ -1,0 +1,32 @@
+GYM TRACKER 2.0 — RELEASE NOTES
+
+Major personal workout tracker redesign.
+
+NEW
+- New dark-first graphite and lime interface with responsive mobile/desktop layout.
+- Home dashboard with weekly workout summary, training week strip, current routine and recent workout.
+- Dedicated Workout tab with active-session persistence, elapsed timer, progress indicator and set logging.
+- Per-set weight/reps inputs and completion controls.
+- Visible rest countdown with skip control and vibration notification where supported.
+- Add, edit and remove exercises while a workout is in progress.
+- Change exercise name, muscle group, target sets, rep range, rest period and icon.
+- Add or remove working sets during a live workout.
+- Five-day routine planner and searchable exercise library.
+- Workout completion summary and persistent workout history.
+- Progress dashboard with training volume chart, exercise strength trend and personal records.
+- Body weight and waist measurement tracking.
+- Profile editor, light/dark theme, JSON backup and restore.
+- Offline app shell through service worker.
+
+DEFAULT PROGRAM
+Sunday: Push
+Monday: Pull
+Tuesday: Legs A
+Wednesday: Rest
+Thursday: Upper Body
+Friday: Lower Body
+Saturday: Rest
+Three working sets per exercise by default.
+
+DATA MIGRATION
+On first launch, version 2.0 reads the previous Gym Tracker data from localStorage key "gt101" when no version 2.0 data exists. It imports the active profile, five-day schedule, completed exercise logs and body measurements. The previous key is not deleted.
