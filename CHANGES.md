@@ -53,3 +53,13 @@ Exercises with no illustration keep the vector tile: Cable crossover, Lat pulldo
 ## v3.6
 - New illustration: Seated calf raise machine.
 - Removed "Leg press calf raise" from the library and default routine; stripped once from saved routines (flag `gym_tracker_cleanup_v2`) and from restored backups. History untouched. Cache `gym-tracker-3.6`.
+
+
+## Additive update (v3.7)
+- Added autosaved notes to an active workout; notes are retained with completed sessions and shown in workout history.
+- Added custom Library exercises with name, target body part, rep range, rest period, gallery-selected illustration and optional video URL.
+- Added editing and removal for custom Library exercises. Built-in exercises can be hidden from the Library without deleting them from existing plans or workout history.
+- Added a Video button beside exercise names in both the selected-day Train view and active workout view.
+- Custom exercise illustrations are resized/compressed before being stored in the existing local browser storage.
+- Existing `gym_tracker_v2` storage key, version 2 data schema, profiles, routines, sessions and measurements are retained; new fields are optional and normalized when older data is loaded.
+- Service-worker cache bumped to `gym-tracker-3.7`.

@@ -30,3 +30,11 @@ Three working sets per exercise by default.
 
 DATA MIGRATION
 On first launch, version 2.0 reads the previous Gym Tracker data from localStorage key "gt101" when no version 2.0 data exists. It imports the active profile, five-day schedule, completed exercise logs and body measurements. The previous key is not deleted.
+
+
+GYM TRACKER 3.7 — ADDITIVE FEATURES
+- Autosaved workout notes, retained in session history.
+- Custom Library exercises with name, target body part, optional gallery illustration and video URL.
+- Edit/remove custom Library exercises; hide built-in Library entries without deleting existing plan or history data.
+- Video button beside exercise names in the Train section.
+- Existing local data key and version 2 data retained; new properties are optional.
