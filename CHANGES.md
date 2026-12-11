@@ -63,3 +63,11 @@ Exercises with no illustration keep the vector tile: Cable crossover, Lat pulldo
 - Custom exercise illustrations are resized/compressed before being stored in the existing local browser storage.
 - Existing `gym_tracker_v2` storage key, version 2 data schema, profiles, routines, sessions and measurements are retained; new fields are optional and normalized when older data is loaded.
 - Service-worker cache bumped to `gym-tracker-3.7`.
+
+
+## Library update (v3.8)
+- Built-in and custom Library exercises can now be edited; the edit form includes a video URL field.
+- Video links saved for built-in exercises are also resolved by name in existing planner/workout copies, so their Train video buttons appear without re-adding the exercise.
+- The Library action is labelled **Delete**. Deleting a built-in exercise hides it from the Library; deleting a custom exercise removes its Library entry. Existing plan copies and workout history are retained.
+- The Library detail view now lets the user select any weekday (Sunday–Saturday) before adding the exercise to the plan.
+- Service-worker cache bumped to `gym-tracker-3.8`; local storage key and schema remain unchanged.

@@ -38,3 +38,9 @@ GYM TRACKER 3.7 — ADDITIVE FEATURES
 - Edit/remove custom Library exercises; hide built-in Library entries without deleting existing plan or history data.
 - Video button beside exercise names in the Train section.
 - Existing local data key and version 2 data retained; new properties are optional.
+
+GYM TRACKER 3.8 — LIBRARY IMPROVEMENTS
+- Edit any built-in or custom Library exercise to add or update its video URL.
+- Rename the Library removal action to Delete. Existing routine copies and workout history are preserved.
+- Choose any day of the week when adding an exercise from its Library detail view.
+- Existing local storage key and version 2 data format retained.
